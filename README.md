@@ -23,7 +23,7 @@ In Harvard's [ToolUniverse](https://github.com/mims-harvard/ToolUniverse/pull/91
 
 In [PrismQuant](https://github.com/ForeverBlue816/PrismQuant/pull/6)'s GPTQ quantizer, `fasterquant` called `torch.cuda.synchronize()` unconditionally, so quantizing on a CPU-only machine crashed after the math had finished. It now synchronizes only when the weights are on a GPU.
 
-13+ more fixes are under maintainer review; each is added here once merged.
+14+ more fixes are under maintainer review; each is added here once merged.
 
 #### Selected projects
 | Project | What it shows |
