@@ -23,6 +23,8 @@ In Harvard's [ToolUniverse](https://github.com/mims-harvard/ToolUniverse/pull/91
 
 In [PrismQuant](https://github.com/ForeverBlue816/PrismQuant/pull/6)'s GPTQ quantizer, `fasterquant` called `torch.cuda.synchronize()` unconditionally, so quantizing on a CPU-only machine crashed after the math had finished. It now synchronizes only when the weights are on a GPU.
 
+In NTU's [PhysioWave](https://github.com/ForeverBlue816/PhysioWave/pull/4), wavelet foundation models for EEG, ECG and sEMG (NeurIPS 2025), the package declared Python 3.9 support, but its PyWavelets 1.8 dependency and `zip(strict=True)` calls need 3.10, so installs on 3.9 failed with an unsatisfiable PyWavelets error rather than a clear version message. It now declares Python 3.10+, matching the lab's own setup docs.
+
 14+ more fixes are under maintainer review; each is added here once merged.
 
 #### Selected projects
