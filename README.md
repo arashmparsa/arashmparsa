@@ -25,6 +25,8 @@ In [PrismQuant](https://github.com/ForeverBlue816/PrismQuant/pull/6)'s GPTQ quan
 
 In NTU's [PhysioWave](https://github.com/ForeverBlue816/PhysioWave/pull/4), wavelet foundation models for EEG, ECG and sEMG (NeurIPS 2025), the package declared Python 3.9 support, but its PyWavelets 1.8 dependency and `zip(strict=True)` calls need 3.10, so installs on 3.9 failed with an unsatisfiable PyWavelets error rather than a clear version message. It now declares Python 3.10+, matching the lab's own setup docs.
 
+In [PCBRouteAgent](https://github.com/chip-ai-agent/PCBRouteAgent/pull/5), where LLM agents plan PCB routing and KiCad's push-and-shove router lays the tracks, the env loader kept the comments that follow values in `.env.example`. Uncommenting the template's Anthropic effort setting stopped the provider with "Invalid Anthropic effort", and its `PCBWORLD_ROOT` line gave a wrong path. Comments after a value are now dropped, and quoted values keep their `#`.
+
 14+ more fixes are under maintainer review; each is added here once merged.
 
 #### Selected projects
