@@ -27,6 +27,8 @@ In NTU's [PhysioWave](https://github.com/ForeverBlue816/PhysioWave/pull/4), wave
 
 In [PCBRouteAgent](https://github.com/chip-ai-agent/PCBRouteAgent/pull/5), where LLM agents plan PCB routing and KiCad's push-and-shove router lays the tracks, the env loader kept the comments that follow values in `.env.example`. Uncommenting the template's Anthropic effort setting stopped the provider with "Invalid Anthropic effort", and its `PCBWORLD_ROOT` line gave a wrong path. Comments after a value are now dropped, and quoted values keep their `#`.
 
+In [imodels](https://github.com/csinva/imodels/pull/340), a Python package for fitting interpretable models such as rule lists and small trees (JOSS 2021), `skope_rules.py` imported `six` without declaring it. Once python-dateutil 4.0 dropped `six`, `import imodels` failed on a fresh install. It no longer needs `six`, and a test imports the package with `six` unavailable.
+
 14+ more fixes are under maintainer review; each is added here once merged.
 
 #### Selected projects
