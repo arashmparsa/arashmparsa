@@ -29,7 +29,11 @@ In [PCBRouteAgent](https://github.com/chip-ai-agent/PCBRouteAgent/pull/5), where
 
 In [imodels](https://github.com/csinva/imodels/pull/340), a Python package for fitting interpretable models such as rule lists and small trees (JOSS 2021), `skope_rules.py` imported `six` without declaring it. Once python-dateutil 4.0 dropped `six`, `import imodels` failed on a fresh install. It no longer needs `six`, and a test imports the package with `six` unavailable.
 
-14+ more fixes are under maintainer review; each is added here once merged.
+In [MultiQC](https://github.com/MultiQC/MultiQC/pull/3767), which combines quality-control results from bioinformatics tools into one report, the ngsderive module still multiplied by 100 after ngsderive v4 switched from fractions to percentages. Read-length support of 89.63% showed as 8963, and v4 strandedness files crashed the module. It now reads both formats correctly.
+
+In Hazy Research's [intelligence-per-watt](https://github.com/HazyResearch/intelligence-per-watt/pull/48), which divides model accuracy by energy or power use, the GPQA loader put the correct answer at option A on every question. On 198 synthetic questions, always answering A scored 100%, which would also inflate the efficiency scores. The options are now shuffled the same way on every run, and always answering A scores 28.3%.
+
+13+ more fixes are under maintainer review; each is added here once merged.
 
 #### Selected projects
 | Project | What it shows |
