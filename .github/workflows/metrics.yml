@@ -5,6 +5,7 @@ on:
   schedule: [{cron: "41 6 * * *"}]
   workflow_dispatch:
 concurrency: {group: metrics, cancel-in-progress: true}
+permissions: {contents: write}
 jobs:
   cards:
     runs-on: ubuntu-latest
@@ -13,7 +14,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/header.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: arashmparsa
           template: classic
@@ -23,7 +24,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/activity.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: arashmparsa
           template: classic
@@ -33,7 +34,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/isocalendar.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: arashmparsa
           template: classic
@@ -45,7 +46,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: arashmparsa
           template: classic
