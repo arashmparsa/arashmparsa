@@ -1,3 +1,38 @@
+<!-- header:start (assets built by build_assets.py, style adapted from SajjadPSavoji/SajjadPSavoji, MIT) -->
+<p>
+<a href="https://arashmparsa.github.io">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Arash Mehrabi Parsa, ML engineer: LLM agents, RAG and evaluation. I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers."></picture>
+</a>
+</p>
+
+<p align="center">
+  <a href="https://arashmparsa.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="34" alt="Website"></picture></a>
+  <a href="https://www.linkedin.com/in/arash-p-33166a108"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
+  <a href="https://arashmparsa.github.io/contributions.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-contributions-dark.svg"><img src="assets/link-contributions-light.svg" height="34" alt="Open-source fixes"></picture></a>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><img src="assets/highlights-light.svg" width="100%" alt="Highlights. 8 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."></picture>
+</p>
+
+## Merged open-source fixes
+
+8 pull requests merged into 8 open-source projects, ranked by GitHub stars:
+
+<p>
+<a href="https://github.com/mims-harvard/ToolUniverse/pull/911"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-1-dark.svg"><img src="assets/oss-1-light.svg" width="100%" alt="mims-harvard/ToolUniverse: 1.8k stars, PR #911 merged. An agent tool returned 4 empty rows instead of 2,965 MedlinePlus genetics pages."></picture></a>
+<a href="https://github.com/csinva/imodels/pull/340"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-2-dark.svg"><img src="assets/oss-2-light.svg" width="100%" alt="csinva/imodels: 1.6k stars, PR #340 merged. Importing imodels failed on fresh installs because of an undeclared dependency."></picture></a>
+<a href="https://github.com/MultiQC/MultiQC/pull/3767"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-3-dark.svg"><img src="assets/oss-3-light.svg" width="100%" alt="MultiQC/MultiQC: 1.5k stars, PR #3767 merged. ngsderive v4 read-length support of 89.63% showed as 8963."></picture></a>
+<a href="https://github.com/ForeverBlue816/PhysioWave/pull/4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-4-dark.svg"><img src="assets/oss-4-light.svg" width="100%" alt="ForeverBlue816/PhysioWave: 288 stars, PR #4 merged. Installs on Python 3.9 failed with a misleading PyWavelets error."></picture></a>
+<a href="https://github.com/ForeverBlue816/PrismQuant/pull/6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-5-dark.svg"><img src="assets/oss-5-light.svg" width="100%" alt="ForeverBlue816/PrismQuant: 158 stars, PR #6 merged. GPTQ quantization crashed on CPU-only machines after the math had finished."></picture></a>
+<a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-6-dark.svg"><img src="assets/oss-6-light.svg" width="100%" alt="HazyResearch/intelligence-per-watt: 122 stars, PR #48 merged. The GPQA loader put the correct answer at option A on every question."></picture></a>
+<a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-7-dark.svg"><img src="assets/oss-7-light.svg" width="100%" alt="chip-ai-agent/PCBRouteAgent: 87 stars, PR #5 merged. Comments after values in the env file crashed the LLM provider."></picture></a>
+<a href="https://github.com/StanfordMIMI/Glyph/pull/2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-8-dark.svg"><img src="assets/oss-8-light.svg" width="100%" alt="StanfordMIMI/Glyph: 39 stars, PR #2 merged. Clinical reports were garbled before embedding on Windows."></picture></a>
+</p>
+
+<sub>Star counts are a snapshot. <a href="https://arashmparsa.github.io/contributions.html">All fixes, including those under review</a></sub>
+<!-- header:end -->
+
 ### Hi, I'm Arash 👋
 
 **ML Engineer · LLM Agents & Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware & firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)**
@@ -8,6 +43,9 @@
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
 </p>
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
 
