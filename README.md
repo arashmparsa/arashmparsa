@@ -15,6 +15,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><img src="assets/highlights-light.svg" width="100%" alt="Highlights. 8 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."></picture>
 </p>
 
+### Hi, I'm Arash 👋
+
+**ML Engineer · LLM Agents & Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware & firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)**
+
 ## Merged open-source fixes
 
 8 pull requests merged into 8 open-source projects, ranked by GitHub stars:
@@ -32,10 +36,6 @@
 
 <sub>Star counts are a snapshot. <a href="https://arashmparsa.github.io/contributions.html">All fixes, including those under review</a></sub>
 <!-- header:end -->
-
-### Hi, I'm Arash 👋
-
-**ML Engineer · LLM Agents & Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware & firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)**
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&hide_rank=true"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328&hide_rank=true" alt="GitHub stats"></picture>
