@@ -146,8 +146,8 @@ KICKER = "ML ENGINEER  \u00b7  BAY AREA"
 ROLE = "LLM agents, RAG and evaluation"
 BANNER_TEXT = ("I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them "
                "carefully enough to trust the numbers.")
-BANNER_CHIPS = [("LLM agents", "blue"), ("LLM evals", "teal"), ("Clinical ML", "coral"),
-                ("Bio-sensing hardware", "amber"), ("Bioinformatics", "green"), ("Open source", "blue")]
+BANNER_CHIPS = [("LLM agents & evals", "blue"), ("Clinical ML at UCSF", "coral"), ("Open source", "teal"),
+                ("Embedded firmware & PCBs", "amber"), ("Bioinformatics: RNA-seq, single-cell", "green")]
 # the right-hand network is labeled with the path in the README: sensors -> data -> models -> evals
 LOOP = ["sense", "data", "model", "eval"]
 
@@ -219,9 +219,10 @@ def banner(c, theme):
         b.append(t(x0, 160 + i * 22, line, 15, c["muted"]))
     x, y = x0, 160 + len(lines) * 22 + 6
     for i, (lab, hue) in enumerate(BANNER_CHIPS):
-        if i == 3:  # two rows of three
-            x, y = x0, y + 34
         s, w = tchip(x, y, lab, c, hue, size=12, h=26)
+        if x + w > 572:  # wrap to the next row
+            x, y = x0, y + 34
+            s, w = tchip(x, y, lab, c, hue, size=12, h=26)
         b.append(s)
         x += w + 8
         assert x < 580, lab
@@ -234,32 +235,39 @@ def banner(c, theme):
 HIGHLIGHTS = [
     ("8", "blue", "merged open-source fixes",
      "Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs."),
+    ("Veru365", "teal", "LLM agents and evals (fintech)",
+     "LLM-as-judge pipelines, red-teaming production financial agents, adversarial eval sets, permission-aware retrieval."),
     ("UCSF", "coral", "clinical ML",
-     "Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model."),
-    ("Veru365", "teal", "LLM agents and evals",
-     "LLM-as-judge pipelines and red-teaming of production financial agents."),
-    ("2015", "amber", "bio-sensing hardware",
-     "At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."),
+     "Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model; eye-flow image analysis in Ophthalmology."),
+    ("2015", "amber", "bio-sensing hardware, UC Berkeley",
+     "Embedded firmware (C++, Teensy/Arduino), four-layer PCBs, sensor signal processing, computer vision for sensing."),
+    ("2022", "blue", "applied ML at Optelligence",
+     "Regression and classification models, CNNs and graph neural networks on experimental data, A/B testing."),
+    ("NCU", "green", "biomedical data, Taiwan",
+     "Blood Raman spectroscopy for cancer detection; bulk and spatial transcriptomics, RNA-seq, single-cell."),
 ]
 
 
 def highlights(c, theme):
-    W, H, gap = 880, 180, 12
-    tw_ = (W - gap * 3) / 4
+    cols, th, gap = 3, 176, 12
+    W = 880
+    rows = (len(HIGHLIGHTS) + cols - 1) // cols
+    H = rows * th + (rows - 1) * gap
+    tw_ = (W - gap * (cols - 1)) / cols
     b = []
     for i, (num, hue, head, body) in enumerate(HIGHLIGHTS):
-        x = i * (tw_ + gap)
-        b.append(f'<rect x="{x + 0.5}" y="0.5" width="{tw_ - 1}" height="{H - 1}" rx="{RADIUS}" fill="{c["card"]}" '
+        x = (i % cols) * (tw_ + gap); yt = (i // cols) * (th + gap)
+        b.append(f'<rect x="{x + 0.5}" y="{yt + 0.5}" width="{tw_ - 1}" height="{th - 1}" rx="{RADIUS}" fill="{c["card"]}" '
                  f'stroke="{c["border"]}"/>')
-        b.append(f'<rect x="{x + 18}" y="18" width="24" height="3" rx="1.5" fill="{c[hue]}"/>')
+        b.append(f'<rect x="{x + 18}" y="{yt + 18}" width="24" height="3" rx="1.5" fill="{c[hue]}"/>')
         assert tw(num, 30, True) < tw_ - 34, num
-        b.append(t(x + 18, 56, num, 30, c[hue], 700, ls=-0.5))
+        b.append(t(x + 18, yt + 56, num, 30, c[hue], 700, ls=-0.5))
         hl = wrap(head, 13, tw_ - 34, bold=True)
         for j, line in enumerate(hl):
-            b.append(t(x + 18, 80 + j * 17, line, 13, c["text"], 700))
-        y0 = 80 + len(hl) * 17 + 4
+            b.append(t(x + 18, yt + 80 + j * 17, line, 13, c["text"], 700))
+        y0 = yt + 80 + len(hl) * 17 + 4
         bl = wrap(body, 12, tw_ - 34)
-        assert y0 + (len(bl) - 1) * 16 < H - 14, (head, bl)
+        assert y0 + (len(bl) - 1) * 16 < yt + th - 12, (head, bl)
         for j, line in enumerate(bl):
             b.append(t(x + 18, y0 + j * 16, line, 12, c["muted"]))
     write("highlights", theme, svg(W, H, "".join(b), "Highlights. " + " ".join(

@@ -1,7 +1,7 @@
 <!-- header:start (assets built by build_assets.py, style adapted from SajjadPSavoji/SajjadPSavoji, MIT) -->
 <p>
 <a href="https://arashmparsa.github.io">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Arash Mehrabi Parsa, ML engineer: LLM agents, RAG and evaluation. I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=1202b"><img src="assets/banner-light.svg?v=1202b" width="100%" alt="Arash Mehrabi Parsa, ML engineer: LLM agents, RAG and evaluation. I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers."></picture>
 </a>
 </p>
 
@@ -12,12 +12,7 @@
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><img src="assets/highlights-light.svg" width="100%" alt="Highlights. 8 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img height="155" src="assets/intro-light.svg" alt="Hi, I'm Arash: ML Engineer · LLM Agents &amp; Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware &amp; firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg?v=1202b"><img src="assets/highlights-light.svg?v=1202b" width="100%" alt="Highlights. 8 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."></picture>
 </p>
 
 <!-- metrics:start (lowlighter/metrics, MIT; updated daily by .github/workflows/metrics.yml) -->
@@ -30,14 +25,6 @@
 <!-- metrics:end -->
 
 Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
-
-| Focus | Where | What |
-|---|---|---|
-| 🤖 **LLM agents & evals** | **Veru365** (fintech) | LLM-as-judge pipelines, red-teaming production financial agents, adversarial evaluation sets, permission-aware retrieval |
-| 🏥 **Clinical ML** | **UCSF** | point-in-time clinical trial matching from timestamped notes: a small CPU-trained model that beats 7-8B open-weight LLMs at a fraction of the compute (manuscript in preparation); eye-flow image analysis in Ophthalmology |
-| 🔌 **Bio-sensing hardware** | **UC Berkeley**, since 2015 | embedded firmware (C++, Teensy/Arduino), four-layer PCB design, sensor signal processing, computer vision for sensing |
-| 📈 **Applied ML in industry** | **Optelligence**, since 2022 | regression and classification models, CNNs and graph neural networks on experimental data, A/B testing |
-| 🧬 **Biomedical data** | **National Central University**, Taiwan | blood Raman spectroscopy for cancer detection (manuscript in preparation); bulk and spatial transcriptomics, RNA-seq, single-cell |
 
 Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
 
