@@ -51,4 +51,10 @@ Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/l
 
 **Elsewhere:** [portfolio](https://arashmparsa.github.io) · [LinkedIn](https://www.linkedin.com/in/arash-p-33166a108)
 
+#### GitHub stats
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub stats" height="190"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"><img src="assets/langs-light.svg" alt="Most used languages" height="190"></picture>
+</p>
+
 <sub>Earlier work (2015-2023, incl. DARPA SWARM) lives at github.com/arashmehrabiparsa, an account I can no longer access.</sub>
