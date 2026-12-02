@@ -12,7 +12,7 @@ req = urllib.request.Request("https://wakatime.com/api/v1/users/current/stats/la
 try:
     resp = urllib.request.urlopen(req, timeout=60)
 except urllib.error.HTTPError as e:
-    sys.exit(f"WakaTime API returned HTTP {e.code}")
+    sys.exit(f"WakaTime API returned HTTP {e.code}: {e.read()[:300]!r}")
 if resp.status == 202:  # stats still being computed (new account)
     print("stats not ready yet (202); skipping"); sys.exit(0)
 data = json.load(resp)["data"]
