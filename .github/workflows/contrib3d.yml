@@ -1,0 +1,24 @@
+# 3D contribution calendar (idea from HowieHwong's profile; generator = yoshi389111/github-profile-3d-contrib, MIT).
+name: 3D contribution calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 6 * * *"
+permissions:
+  contents: write
+jobs:
+  contrib3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: profile-3d-contrib
+          commit_message: Update 3D contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
