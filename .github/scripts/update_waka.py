@@ -26,5 +26,10 @@ new, n = re.subn(r"(?s)(<!--START_SECTION:waka-->).*?(<!--END_SECTION:waka-->)",
                  lambda m: m[1] + "\n" + "\n".join(lines) + "\n" + m[2], old)
 if n != 1:
     sys.exit("expected exactly one waka section")
+# Same numbers as JSON for arashmparsa.github.io (fetched from raw.githubusercontent.com).
+summary = {"range": data.get("human_readable_range", "Last 7 days"),
+           "total": data.get("human_readable_total", ""),
+           "languages": [{"name": l["name"], "text": l["text"], "percent": round(l["percent"], 2)} for l in langs]}
+open("waka.json", "w", encoding="utf-8").write(json.dumps(summary, indent=1) + chr(10))
 if new != old:
     open(p, "w", encoding="utf-8").write(new); print("README updated")
