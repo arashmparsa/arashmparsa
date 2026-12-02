@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-labelledby="t">
+<title id="t">Hi, I'm Arash: ML Engineer · LLM Agents &amp; Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware &amp; firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)</title>
+<style>.h{font:600 18px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#58A6FF}.r{font:600 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#c9d1d9}@keyframes f{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}.row{opacity:0;animation:f .5s ease-out forwards}</style>
+<rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#00000000"/>
+<text x="25" y="35" class="h">Hi, I'm Arash 👋</text>
+<g class="row" style="animation-delay:150ms"><circle cx="31" cy="57.5" r="4.5" fill="#58A6FF"/><text x="45" y="62" class="r">ML Engineer</text></g>
+<g class="row" style="animation-delay:270ms"><circle cx="31" cy="79.5" r="4.5" fill="#58A6FF"/><text x="45" y="84" class="r">LLM Agents &amp; Evals</text></g>
+<g class="row" style="animation-delay:390ms"><circle cx="31" cy="101.5" r="4.5" fill="#f0776c"/><text x="45" y="106" class="r">Clinical ML at UCSF</text></g>
+<g class="row" style="animation-delay:510ms"><circle cx="31" cy="123.5" r="4.5" fill="#3fb9a0"/><text x="45" y="128" class="r">Open-source contributor</text></g>
+<g class="row" style="animation-delay:630ms"><circle cx="31" cy="145.5" r="4.5" fill="#e3a34a"/><text x="45" y="150" class="r">Embedded hardware &amp; firmware, PCBs (UC Berkeley) bio-sensing</text></g>
+<g class="row" style="animation-delay:750ms"><circle cx="31" cy="167.5" r="4.5" fill="#3fb9a0"/><text x="45" y="172" class="r">Bioinformatics (RNA-seq, single-cell)</text></g>
+</svg>
