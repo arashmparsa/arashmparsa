@@ -142,7 +142,7 @@ def write(name, theme, content):
 # ---------------------------------------------------------------- banner
 # DATA: all from the public profile README / GitHub bio.
 NAME = "Arash Mehrabi Parsa"
-KICKER = "HI, I'M ARASH 0001F44B  00B7  ML ENGINEER  00B7  BAY AREA"
+KICKER = "HI, I'M ARASH 👋  ·  ML ENGINEER  ·  BAY AREA"
 ROLE = "LLM agents, RAG and evaluation"
 BANNER_TEXT = ("I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them "
                "carefully enough to trust the numbers.")
