@@ -26,6 +26,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
 </p>
 
+<p align="center"><img alt="3D contribution calendar" src="https://raw.githubusercontent.com/arashmparsa/arashmparsa/output/contrib-3d.svg" width="100%"></p>
+
 Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
 
 | Focus | Where | What |
