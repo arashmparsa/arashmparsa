@@ -3,7 +3,10 @@
 **ML Engineer · LLM Agents & Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware & firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)**
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=7b422170"><img src="assets/stats-light.svg?v=7b422170" alt="GitHub stats" width="49%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg?v=7b422170"><img src="assets/langs-light.svg?v=7b422170" alt="Most used languages" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328" alt="Most used languages"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
 </p>
 
 Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
