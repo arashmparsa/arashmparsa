@@ -1,0 +1,55 @@
+# lowlighter/metrics (MIT): compact 2x2 stat cards for the profile README.
+# Needs a repo secret METRICS_TOKEN (classic PAT, scopes: read:user, repo is NOT required for public data).
+name: Metrics cards
+on:
+  schedule: [{cron: "41 6 * * *"}]
+  workflow_dispatch:
+concurrency: {group: metrics, cancel-in-progress: true}
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Header
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/header.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: arashmparsa
+          template: classic
+          base: header
+          config_timezone: America/Los_Angeles
+      - name: Activity and community
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/activity.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: arashmparsa
+          template: classic
+          base: activity, community
+          config_timezone: America/Los_Angeles
+      - name: Isometric calendar
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/isocalendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: arashmparsa
+          template: classic
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_timezone: America/Los_Angeles
+      - name: Languages
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: arashmparsa
+          template: classic
+          base: ""
+          plugin_languages: yes
+          plugin_languages_ignored: jupyter notebook, html
+          config_timezone: America/Los_Angeles
