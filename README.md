@@ -33,7 +33,7 @@ In [MultiQC](https://github.com/MultiQC/MultiQC/pull/3767), which combines quali
 
 In Hazy Research's [intelligence-per-watt](https://github.com/HazyResearch/intelligence-per-watt/pull/48), which divides model accuracy by energy or power use, the GPQA loader put the correct answer at option A on every question. On 198 synthetic questions, always answering A scored 100%, which would also inflate the efficiency scores. The options are now shuffled the same way on every run, and always answering A scores 28.3%.
 
-[13+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+[15+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
