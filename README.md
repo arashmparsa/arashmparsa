@@ -15,17 +15,6 @@ Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM ag
 Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
 
 #### Open-source contributions
-<p>
-<a href="https://github.com/HazyResearch/intelligence-per-watt/pull/48"><img src="https://img.shields.io/badge/merged-intelligence--per--watt-2ea44f?logo=github&style=flat-square" alt="merged in intelligence-per-watt"></a>
-<a href="https://github.com/MultiQC/MultiQC/pull/3767"><img src="https://img.shields.io/badge/merged-MultiQC-2ea44f?logo=github&style=flat-square" alt="merged in MultiQC"></a>
-<a href="https://github.com/csinva/imodels/pull/340"><img src="https://img.shields.io/badge/merged-imodels-2ea44f?logo=github&style=flat-square" alt="merged in imodels"></a>
-<a href="https://github.com/chip-ai-agent/PCBRouteAgent/pull/5"><img src="https://img.shields.io/badge/merged-PCBRouteAgent-2ea44f?logo=github&style=flat-square" alt="merged in PCBRouteAgent"></a>
-<a href="https://github.com/ForeverBlue816/PhysioWave/pull/4"><img src="https://img.shields.io/badge/merged-PhysioWave-2ea44f?logo=github&style=flat-square" alt="merged in PhysioWave"></a>
-<a href="https://github.com/mims-harvard/ToolUniverse/pull/911"><img src="https://img.shields.io/badge/merged-ToolUniverse-2ea44f?logo=github&style=flat-square" alt="merged in ToolUniverse"></a>
-<a href="https://github.com/ForeverBlue816/PrismQuant/pull/6"><img src="https://img.shields.io/badge/merged-PrismQuant-2ea44f?logo=github&style=flat-square" alt="merged in PrismQuant"></a>
-<a href="https://github.com/StanfordMIMI/Glyph/pull/2"><img src="https://img.shields.io/badge/merged-Glyph-2ea44f?logo=github&style=flat-square" alt="merged in Glyph"></a>
-</p>
-
 I fix bugs in the research code behind papers I read: the quiet kind, where a pipeline keeps running but returns plausible, wrong results. Merged so far:
 
 In Stanford MIMI's [Glyph](https://github.com/StanfordMIMI/Glyph/pull/2), which learns sparse concepts from foundation-model embeddings of clinical reports, labs and images, report files were decoded with the machine's locale. On Windows that turned UTF-8 symbols such as ×, ± and ≥ into garbage before tokenization, silently shifting the embeddings. Reports and lab JSON are now read as UTF-8.
