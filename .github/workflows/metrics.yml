@@ -52,5 +52,4 @@ jobs:
           template: classic
           base: ""
           plugin_languages: yes
-          plugin_languages_ignored: jupyter notebook, html
           config_timezone: America/Los_Angeles

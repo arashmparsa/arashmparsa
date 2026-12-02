@@ -17,13 +17,17 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img height="155" src="assets/intro-light.svg" alt="Hi, I'm Arash: ML Engineer · LLM Agents &amp; Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware &amp; firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&hide_rank=true&disable_animations=true"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328&hide_rank=true&disable_animations=true" alt="GitHub stats"></picture>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&disable_animations=true"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328&disable_animations=true" alt="Most used languages"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
 </p>
 
-<p align="center"><img alt="3D contribution calendar" src="https://raw.githubusercontent.com/arashmparsa/arashmparsa/output/contrib-3d.svg" width="65%"></p>
+<!-- metrics:start (lowlighter/metrics, MIT; updated daily by .github/workflows/metrics.yml) -->
+<p align="center">
+<a href="https://github.com/arashmparsa"><img align="center" width="49%" src="metrics/header.svg" alt="GitHub summary"></a>
+<a href="https://github.com/arashmparsa"><img align="center" width="49%" src="metrics/activity.svg" alt="Activity and community"></a>
+<a href="https://github.com/arashmparsa"><img align="center" width="49%" src="metrics/isocalendar.svg" alt="Contribution calendar"></a>
+<a href="https://github.com/arashmparsa"><img align="center" width="49%" src="metrics/languages.svg" alt="Languages"></a>
+</p>
+<!-- metrics:end -->
 
 Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
 
