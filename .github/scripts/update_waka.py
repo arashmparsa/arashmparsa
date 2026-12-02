@@ -1,13 +1,21 @@
 """Write last-7-days WakaTime coding time (by language) between the waka markers in README.md.
 Skips quietly (no change) when WAKATIME_API_KEY is not set or there is no activity yet."""
-import base64, json, os, re, sys, urllib.request
+import base64, json, os, re, sys, urllib.error, urllib.request
 
 key = os.environ.get("WAKATIME_API_KEY", "").strip()
 if not key:
     print("WAKATIME_API_KEY not set; skipping"); sys.exit(0)
 req = urllib.request.Request("https://wakatime.com/api/v1/users/current/stats/last_7_days",
-                             headers={"Authorization": "Basic " + base64.b64encode(key.encode()).decode()})
-data = json.load(urllib.request.urlopen(req, timeout=60))["data"]
+                             headers={"Authorization": "Basic " + base64.b64encode(key.encode()).decode(),
+                                      "User-Agent": "profile-readme-waka/1.0 (+https://github.com/arashmparsa/arashmparsa)",
+                                      "Accept": "application/json"})
+try:
+    resp = urllib.request.urlopen(req, timeout=60)
+except urllib.error.HTTPError as e:
+    sys.exit(f"WakaTime API returned HTTP {e.code}")
+if resp.status == 202:  # stats still being computed (new account)
+    print("stats not ready yet (202); skipping"); sys.exit(0)
+data = json.load(resp)["data"]
 langs = [l for l in data.get("languages", []) if l.get("total_seconds", 0) >= 60 and l["name"] != "Other"][:12]
 if not langs:
     print("no activity yet; skipping"); sys.exit(0)
