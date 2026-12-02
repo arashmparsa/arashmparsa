@@ -2,7 +2,7 @@ name: WakaTime stats
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 7 * * *"
+    - cron: "23 7,19 * * *"
 permissions:
   contents: write
 jobs:
@@ -14,8 +14,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Update WakaTime section
-        env:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
         run: python .github/scripts/update_waka.py
       - name: Commit if changed
         run: |
