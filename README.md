@@ -1,7 +1,7 @@
 <!-- header:start (assets built by build_assets.py, style adapted from SajjadPSavoji/SajjadPSavoji, MIT) -->
 <p>
 <a href="https://arashmparsa.github.io">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=1202b"><img src="assets/banner-light.svg?v=1202b" width="100%" alt="Arash Mehrabi Parsa, ML engineer: LLM agents, RAG and evaluation. I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=1202c"><img src="assets/banner-light.svg?v=1202c" width="100%" alt="Arash Mehrabi Parsa, ML engineer: LLM agents, RAG and evaluation. I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers."></picture>
 </a>
 </p>
 
