@@ -19,6 +19,25 @@
 
 **ML Engineer · LLM Agents & Evals · Clinical ML at UCSF · Open-source contributor · Embedded hardware & firmware, PCBs (UC Berkeley) bio-sensing · Bioinformatics (RNA-seq, single-cell)**
 
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&hide_rank=true"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328&hide_rank=true" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328" alt="Most used languages"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
+</p>
+
+Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
+
+| Focus | Where | What |
+|---|---|---|
+| 🤖 **LLM agents & evals** | **Veru365** (fintech) | LLM-as-judge pipelines, red-teaming production financial agents, adversarial evaluation sets, permission-aware retrieval |
+| 🏥 **Clinical ML** | **UCSF** | point-in-time clinical trial matching from timestamped notes: a small CPU-trained model that beats 7-8B open-weight LLMs at a fraction of the compute (manuscript in preparation); eye-flow image analysis in Ophthalmology |
+| 🔌 **Bio-sensing hardware** | **UC Berkeley**, since 2015 | embedded firmware (C++, Teensy/Arduino), four-layer PCB design, sensor signal processing, computer vision for sensing |
+| 📈 **Applied ML in industry** | **Optelligence**, since 2022 | regression and classification models, CNNs and graph neural networks on experimental data, A/B testing |
+| 🧬 **Biomedical data** | **National Central University**, Taiwan | blood Raman spectroscopy for cancer detection (manuscript in preparation); bulk and spatial transcriptomics, RNA-seq, single-cell |
+
+Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
+
 ## Merged open-source fixes
 
 8 pull requests merged into 8 open-source projects, ranked by GitHub stars:
@@ -36,28 +55,6 @@
 
 <sub>Star counts are a snapshot. <a href="https://arashmparsa.github.io/contributions.html">All fixes, including those under review</a></sub>
 <!-- header:end -->
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&hide_rank=true"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api?username=arashmparsa&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328&hide_rank=true" alt="GitHub stats"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=github_dark&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF"><img height="155" src="https://profile-readme-stats-cards.vercel.app/api/top-langs/?username=arashmparsa&layout=compact&exclude_repo=arashmparsa.github.io,Speedtest,opendata&theme=default&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&ring_color=58A6FF&text_color=1f2328" alt="Most used languages"></picture>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=bd5ed323"><img height="155" src="assets/stats-light.svg?v=bd5ed323" alt="Open-source research fixes"></picture>
-</p>
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
-
-| Focus | Where | What |
-|---|---|---|
-| 🤖 **LLM agents & evals** | **Veru365** (fintech) | LLM-as-judge pipelines, red-teaming production financial agents, adversarial evaluation sets, permission-aware retrieval |
-| 🏥 **Clinical ML** | **UCSF** | point-in-time clinical trial matching from timestamped notes: a small CPU-trained model that beats 7-8B open-weight LLMs at a fraction of the compute (manuscript in preparation); eye-flow image analysis in Ophthalmology |
-| 🔌 **Bio-sensing hardware** | **UC Berkeley**, since 2015 | embedded firmware (C++, Teensy/Arduino), four-layer PCB design, sensor signal processing, computer vision for sensing |
-| 📈 **Applied ML in industry** | **Optelligence**, since 2022 | regression and classification models, CNNs and graph neural networks on experimental data, A/B testing |
-| 🧬 **Biomedical data** | **National Central University**, Taiwan | blood Raman spectroscopy for cancer detection (manuscript in preparation); bulk and spatial transcriptomics, RNA-seq, single-cell |
-
-Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
 
 #### Open-source contributions
 I fix bugs in the research code behind papers I read: the quiet kind, where a pipeline keeps running but returns plausible, wrong results. Merged so far:
@@ -88,6 +85,9 @@ In Hazy Research's [intelligence-per-watt](https://github.com/HazyResearch/intel
 | [agent-permission-gateway](https://github.com/arashmparsa/agent-permission-gateway) | Enforcement layer between an LLM agent and its tools: default-deny roles, PII tokenization, hash-chained audit log |
 | [pushback-eval](https://github.com/arashmparsa/pushback-eval) | Multi-turn sycophancy eval with a validated grader |
 | [insider-cluster-radar](https://github.com/arashmparsa/insider-cluster-radar) | SEC Form 4 pipeline into Postgres and a look-ahead-safe event study (an honest null result) |
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 #### Certifications
 Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
