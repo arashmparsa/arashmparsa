@@ -51,7 +51,7 @@ I fix bugs in the research code behind papers I read: the quiet kind, where a pi
 
 In Stanford MIMI's [Glyph](https://github.com/StanfordMIMI/Glyph/pull/2), which learns sparse concepts from foundation-model embeddings of clinical reports, labs and images, report files were decoded with the machine's locale. On Windows that turned UTF-8 symbols such as ×, ± and ≥ into garbage before tokenization, silently shifting the embeddings. Reports and lab JSON are now read as UTF-8.
 
-In Harvard's [ToolUniverse](https://github.com/mims-harvard/ToolUniverse/pull/911), a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page.
+In Harvard's [ToolUniverse](https://github.com/mims-harvard/ToolUniverse/pull/911), a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A [second fix](https://github.com/mims-harvard/ToolUniverse/pull/934) made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53.
 
 In [PrismQuant](https://github.com/ForeverBlue816/PrismQuant/pull/6)'s GPTQ quantizer, `fasterquant` called `torch.cuda.synchronize()` unconditionally, so quantizing on a CPU-only machine crashed after the math had finished. It now synchronizes only when the weights are on a GPU.
 
@@ -65,7 +65,7 @@ In [MultiQC](https://github.com/MultiQC/MultiQC/pull/3767), which combines quali
 
 In Hazy Research's [intelligence-per-watt](https://github.com/HazyResearch/intelligence-per-watt/pull/48), which divides model accuracy by energy or power use, the GPQA loader put the correct answer at option A on every question. On 198 synthetic questions, always answering A scored 100%, which would also inflate the efficiency scores. The options are now shuffled the same way on every run, and always answering A scores 28.3%.
 
-[15+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+[21+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
