@@ -67,7 +67,7 @@ In Hazy Research's [intelligence-per-watt](https://github.com/HazyResearch/intel
 
 In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for Mueller-matrix polarimetry with Lu-Chipman decomposition, the retarder's MR[0,0] was set on the batch dimensions instead of the matrix, so for image inputs it was wrong at most pixels (30 of 40 in a synthetic test) and the decomposition no longer rebuilt the Mueller matrix. It is now set per pixel, and M is reconstructed to 1e-15.
 
-[22+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+[18+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
