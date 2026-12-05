@@ -87,9 +87,9 @@ In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for 
 Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres&theme=dark" height="44" alt="Python, PyTorch, scikit-learn, PostgreSQL">
+  <a href="https://arashmparsa.github.io/expertise.html"><img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres&theme=dark" height="44" alt="Python, PyTorch, scikit-learn, PostgreSQL"></a>
   &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker,aws,linux,bash,git,github,vscode&theme=dark" height="44" alt="Docker, AWS, Linux, Bash, Git, GitHub, VS Code">
+  <a href="https://arashmparsa.github.io/expertise.html"><img src="https://skillicons.dev/icons?i=docker,aws,linux,bash,git,github,vscode&theme=dark" height="44" alt="Docker, AWS, Linux, Bash, Git, GitHub, VS Code"></a>
 </p>
 
 **Stack:** Python, SQL/PostgreSQL, PyTorch, scikit-learn, XGBoost, Hugging Face, Scanpy/Squidpy, Nextflow, Docker, AWS.
