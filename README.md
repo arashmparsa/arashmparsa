@@ -26,7 +26,7 @@
 </p>
 <!-- metrics:end -->
 
-Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems.
+Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems. <em>Having mental breakdowns from the breadth of interdisciplinary exposure is expected.</em>
 
 Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
 
@@ -84,7 +84,7 @@ In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for 
 <!--END_SECTION:waka-->
 
 #### Certifications
-Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
+Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026) · Introduction to evals (Dec 2026) · Tool use with the Messages API (Dec 2026) · Introduction to Model Context Protocol (Dec 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
 
 <h4 align="center">Languages &amp; tools</h4>
 
