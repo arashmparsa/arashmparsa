@@ -352,10 +352,15 @@ def oss_row(c, theme, i, owner, repo, num, stars, fix):
 
 # ---------------------------------------------------------------- link buttons
 # (file, label, icon: file in assets/icons or inline Lucide paths, how to colour it)
+ICON_AWARD = '<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/>'  # Lucide award, ISC
+ICON_CHART = '<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>'  # Lucide chart-column, ISC
+
 LINKS = [
     ("website", "Website", "ui-globe", "blue"),
     ("linkedin", "LinkedIn", "linkedin", None),
     ("contributions", "Open-source fixes", ICON_PR, "green"),
+    ("expertise", "Expertise", ICON_CHART, "teal"),
+    ("certificates", "Certificates", ICON_AWARD, "amber"),
 ]
 
 

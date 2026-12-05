@@ -9,6 +9,8 @@
   <a href="https://arashmparsa.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="34" alt="Website"></picture></a>
   <a href="https://www.linkedin.com/in/arash-p-33166a108"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
   <a href="https://arashmparsa.github.io/contributions.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-contributions-dark.svg"><img src="assets/link-contributions-light.svg" height="34" alt="Open-source fixes"></picture></a>
+  <a href="https://arashmparsa.github.io/expertise.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-expertise-dark.svg"><img src="assets/link-expertise-light.svg" height="34" alt="Expertise"></picture></a>
+  <a href="https://arashmparsa.github.io/certificates.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-certificates-dark.svg"><img src="assets/link-certificates-light.svg" height="34" alt="Certificates"></picture></a>
 </p>
 
 <p>
@@ -83,6 +85,12 @@ In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for 
 
 #### Certifications
 Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres&theme=dark" height="44" alt="Python, PyTorch, scikit-learn, PostgreSQL">
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,bash,git,github,vscode&theme=dark" height="44" alt="Docker, AWS, Linux, Bash, Git, GitHub, VS Code">
+</p>
 
 **Stack:** Python, SQL/PostgreSQL, PyTorch, scikit-learn, XGBoost, Hugging Face, Scanpy/Squidpy, Nextflow, Docker, AWS.
 
