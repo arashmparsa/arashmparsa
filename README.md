@@ -86,11 +86,32 @@ In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for 
 #### Certifications
 Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
 
-<p align="left">
-  <a href="https://arashmparsa.github.io/expertise.html"><img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres&theme=dark" height="44" alt="Python, PyTorch, scikit-learn, PostgreSQL"></a>
-  &nbsp;&nbsp;
-  <a href="https://arashmparsa.github.io/expertise.html"><img src="https://skillicons.dev/icons?i=docker,aws,linux,bash,git,github,vscode&theme=dark" height="44" alt="Docker, AWS, Linux, Bash, Git, GitHub, VS Code"></a>
-</p>
+<h4 align="center">Languages &amp; tools</h4>
+
+<p align="center"><sub><b>LANGUAGES</b></sub><br>
+<a href="https://www.python.org"><img src="https://cdn.simpleicons.org/python" height="34" alt="Python" title="Python"></a>&nbsp;&nbsp;<a href="https://isocpp.org"><img src="https://cdn.simpleicons.org/cplusplus" height="34" alt="C++" title="C++"></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://cdn.simpleicons.org/html5" height="34" alt="HTML" title="HTML"></a>&nbsp;&nbsp;<a href="https://www.latex-project.org"><img src="https://cdn.simpleicons.org/latex/008080/white" height="34" alt="LaTeX" title="LaTeX"></a>&nbsp;&nbsp;<a href="https://www.gnu.org/software/bash/"><img src="https://cdn.simpleicons.org/gnubash" height="34" alt="Bash" title="Bash"></a><br><sub>SQL</sub></p>
+
+<p align="center"><sub><b>MACHINE LEARNING</b></sub><br>
+<a href="https://pytorch.org"><img src="https://cdn.simpleicons.org/pytorch" height="34" alt="PyTorch" title="PyTorch"></a>&nbsp;&nbsp;<a href="https://scikit-learn.org"><img src="https://cdn.simpleicons.org/scikitlearn" height="34" alt="scikit-learn" title="scikit-learn"></a>&nbsp;&nbsp;<a href="https://numpy.org"><img src="https://cdn.simpleicons.org/numpy/013243/white" height="34" alt="NumPy" title="NumPy"></a>&nbsp;&nbsp;<a href="https://pandas.pydata.org"><img src="https://cdn.simpleicons.org/pandas/150458/white" height="34" alt="pandas" title="pandas"></a>&nbsp;&nbsp;<a href="https://jupyter.org"><img src="https://cdn.simpleicons.org/jupyter" height="34" alt="Jupyter" title="Jupyter"></a><br><sub>XGBoost</sub></p>
+
+<p align="center"><sub><b>LLM SYSTEMS</b></sub><br>
+<a href="https://www.anthropic.com/claude"><img src="https://cdn.simpleicons.org/claude" height="34" alt="Claude" title="Claude"></a>&nbsp;&nbsp;<a href="https://docs.anthropic.com"><img src="https://cdn.simpleicons.org/anthropic/191919/white" height="34" alt="Anthropic API" title="Anthropic API"></a>&nbsp;&nbsp;<a href="https://huggingface.co"><img src="https://cdn.simpleicons.org/huggingface" height="34" alt="Hugging Face" title="Hugging Face"></a><br><sub>MCP · RAG · LLM-as-judge evals</sub></p>
+
+<p align="center"><sub><b>DATA</b></sub><br>
+<a href="https://www.postgresql.org"><img src="https://cdn.simpleicons.org/postgresql" height="34" alt="PostgreSQL" title="PostgreSQL"></a>&nbsp;&nbsp;<a href="https://redis.io"><img src="https://cdn.simpleicons.org/redis" height="34" alt="Redis" title="Redis"></a><br><sub>TimescaleDB</sub></p>
+
+<p align="center"><sub><b>DEVOPS</b></sub><br>
+<a href="https://www.docker.com"><img src="https://cdn.simpleicons.org/docker" height="34" alt="Docker" title="Docker"></a>&nbsp;&nbsp;<a href="https://kubernetes.io"><img src="https://cdn.simpleicons.org/kubernetes" height="34" alt="Kubernetes" title="Kubernetes"></a>&nbsp;&nbsp;<a href="https://kernel.org"><img src="https://cdn.simpleicons.org/linux" height="34" alt="Linux" title="Linux"></a>&nbsp;&nbsp;<a href="https://git-scm.com"><img src="https://cdn.simpleicons.org/git" height="34" alt="Git" title="Git"></a>&nbsp;&nbsp;<a href="https://github.com"><img src="https://cdn.simpleicons.org/github/181717/white" height="34" alt="GitHub" title="GitHub"></a><br><sub>AWS</sub></p>
+
+<p align="center"><sub><b>APIS</b></sub><br>
+<a href="https://fastapi.tiangolo.com"><img src="https://cdn.simpleicons.org/fastapi" height="34" alt="FastAPI" title="FastAPI"></a></p>
+
+<p align="center"><sub><b>BIOINFORMATICS</b></sub><br>
+<a href="https://www.nextflow.io"><img src="https://cdn.simpleicons.org/nextflow" height="34" alt="Nextflow" title="Nextflow"></a><br><sub>Scanpy/Squidpy · PyDESeq2 · Latch</sub></p>
+
+<p align="center"><sub><b>HARDWARE</b></sub><br>
+<a href="https://www.kicad.org"><img src="https://cdn.simpleicons.org/kicad" height="34" alt="KiCad" title="KiCad"></a><br><sub>embedded firmware · four-layer PCBs</sub></p>
+
 
 **Stack:** Python, SQL/PostgreSQL, PyTorch, scikit-learn, XGBoost, Hugging Face, Scanpy/Squidpy, Nextflow, Docker, AWS.
 
