@@ -233,7 +233,7 @@ def banner(c, theme):
 # ---------------------------------------------------------------- highlights
 # DATA: public facts from the profile README only (no unpublished results, no collaborator names).
 HIGHLIGHTS = [
-    ("8", "blue", "merged open-source fixes",
+    ("10", "blue", "merged open-source fixes",
      "Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs."),
     ("Veru365", "teal", "LLM agents and evals (fintech)",
      "LLM-as-judge pipelines, red-teaming production financial agents, adversarial eval sets, permission-aware retrieval."),

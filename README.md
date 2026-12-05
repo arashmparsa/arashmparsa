@@ -14,7 +14,7 @@
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg?v=1202b"><img src="assets/highlights-light.svg?v=1202b" width="100%" alt="Highlights. 8 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg?v=1204"><img src="assets/highlights-light.svg?v=1204" width="100%" alt="Highlights. 10 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model. Veru365 LLM agents and evals: LLM-as-judge pipelines and red-teaming of production financial agents. 2015 bio-sensing hardware: At UC Berkeley since 2015: embedded firmware, four-layer PCBs and sensor signal processing."></picture>
 </p>
 
 <!-- metrics:start (lowlighter/metrics, MIT; updated daily by .github/workflows/metrics.yml) -->
