@@ -69,7 +69,9 @@ In Hazy Research's [intelligence-per-watt](https://github.com/HazyResearch/intel
 
 In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for Mueller-matrix polarimetry with Lu-Chipman decomposition, the retarder's MR[0,0] was set on the batch dimensions instead of the matrix, so for image inputs it was wrong at most pixels (30 of 40 in a synthetic test) and the decomposition no longer rebuilt the Mueller matrix. It is now set per pixel, and M is reconstructed to 1e-15.
 
-[18+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+In ASU's [SimPhony](https://github.com/ScopeX-ASU/SimPhony/pull/4), a simulator for the energy and latency of photonic AI accelerators, the energy calculator turned switching cycles into seconds with `10e-9`, which is 1e-8 rather than 1e-9. Computation latencies came out 10x too large and were then added to memory latencies in seconds. The factor is now 1e-9, and a test with a small synthetic layer checks the result; energy numbers are unchanged.
+
+[23+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
