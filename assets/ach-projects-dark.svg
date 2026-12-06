@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="120" viewBox="0 0 104 120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="10 projects with a merged fix"><title>10 projects with a merged fix</title>
+<circle cx="52" cy="44" r="38" fill="#151b23" stroke="#2a313c"/>
+<circle cx="52" cy="44" r="31" fill="none" stroke="#7aa2ff" stroke-width="2" stroke-dasharray="3 3"/>
+<g transform="translate(40 20)" fill="none" stroke="#7aa2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4 8 4-8 4z M4 12l8 4 8-4 M4 16l8 4 8-4"/></g>
+<text x="52" y="64" font-size="15" font-weight="700" text-anchor="middle" fill="#e6edf3">10</text>
+<text x="52" y="102" font-size="10.5" text-anchor="middle" fill="#9198a1">projects with</text>
+<text x="52" y="115" font-size="10.5" text-anchor="middle" fill="#9198a1">a merged fix</text></svg>

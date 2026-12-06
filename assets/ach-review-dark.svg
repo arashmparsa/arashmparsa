@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="120" viewBox="0 0 104 120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="24 fixes under maintainer review"><title>24 fixes under maintainer review</title>
+<circle cx="52" cy="44" r="38" fill="#151b23" stroke="#2a313c"/>
+<circle cx="52" cy="44" r="31" fill="none" stroke="#ff8f7a" stroke-width="2" stroke-dasharray="3 3"/>
+<g transform="translate(40 20)" fill="none" stroke="#ff8f7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z M12 9a3 3 0 1 0 0.01 0"/></g>
+<text x="52" y="64" font-size="15" font-weight="700" text-anchor="middle" fill="#e6edf3">24</text>
+<text x="52" y="102" font-size="10.5" text-anchor="middle" fill="#9198a1">fixes under</text>
+<text x="52" y="115" font-size="10.5" text-anchor="middle" fill="#9198a1">review</text></svg>
