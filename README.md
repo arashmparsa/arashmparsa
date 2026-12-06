@@ -30,6 +30,19 @@ Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM ag
 
 Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
 
+<!-- achievements:start (built by make_achievements.py; numbers computed from the contribution log) -->
+<h4 align="center">Achievements</h4>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-first-dark.svg"><img src="assets/ach-first-light.svg" width="92" alt="first"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-merged-dark.svg"><img src="assets/ach-merged-light.svg" width="92" alt="merged"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-projects-dark.svg"><img src="assets/ach-projects-light.svg" width="92" alt="projects"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-unis-dark.svg"><img src="assets/ach-unis-light.svg" width="92" alt="unis"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-repeat-dark.svg"><img src="assets/ach-repeat-light.svg" width="92" alt="repeat"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-certs-dark.svg"><img src="assets/ach-certs-light.svg" width="92" alt="certs"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-review-dark.svg"><img src="assets/ach-review-light.svg" width="92" alt="review"></picture>
+</p>
+<!-- achievements:end -->
+
 ## Merged open-source fixes
 
 8 pull requests merged into 8 open-source projects, ranked by GitHub stars:
@@ -120,16 +133,3 @@ Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/l
 **Elsewhere:** [portfolio](https://arashmparsa.github.io) · [LinkedIn](https://www.linkedin.com/in/arash-p-33166a108)
 
 <sub>Earlier work (2015-2023, incl. DARPA SWARM) is in older Dropbox and GitHub accounts (such as github.com/arashmehrabiparsa) that I can no longer sign in to.</sub>
-
-<!-- achievements:start (built by make_achievements.py; numbers computed from the contribution log) -->
-<h4 align="center">Achievements</h4>
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-first-dark.svg"><img src="assets/ach-first-light.svg" width="92" alt="first"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-merged-dark.svg"><img src="assets/ach-merged-light.svg" width="92" alt="merged"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-projects-dark.svg"><img src="assets/ach-projects-light.svg" width="92" alt="projects"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-unis-dark.svg"><img src="assets/ach-unis-light.svg" width="92" alt="unis"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-repeat-dark.svg"><img src="assets/ach-repeat-light.svg" width="92" alt="repeat"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-certs-dark.svg"><img src="assets/ach-certs-light.svg" width="92" alt="certs"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-review-dark.svg"><img src="assets/ach-review-light.svg" width="92" alt="review"></picture>
-</p>
-<!-- achievements:end -->
