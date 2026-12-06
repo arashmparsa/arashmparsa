@@ -119,7 +119,7 @@ Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/l
 
 **Elsewhere:** [portfolio](https://arashmparsa.github.io) · [LinkedIn](https://www.linkedin.com/in/arash-p-33166a108)
 
-<sub>Earlier work (2015-2023, incl. DARPA SWARM) lives at github.com/arashmehrabiparsa, an account I can no longer access.</sub>
+<sub>Earlier work (2015-2023, incl. DARPA SWARM) is in older Dropbox and GitHub accounts (such as github.com/arashmehrabiparsa) that I can no longer sign in to.</sub>
 
 <!-- achievements:start (built by make_achievements.py; numbers computed from the contribution log) -->
 <h4 align="center">Achievements</h4>
