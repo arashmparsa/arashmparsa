@@ -86,7 +86,13 @@ In [mm_torch](https://github.com/hahnec/mm_torch/pull/1), a PyTorch library for 
 
 In ASU's [SimPhony](https://github.com/ScopeX-ASU/SimPhony/pull/4), a simulator for the energy and latency of photonic AI accelerators, the energy calculator turned switching cycles into seconds with `10e-9`, which is 1e-8 rather than 1e-9. Computation latencies came out 10x too large and were then added to memory latencies in seconds. The factor is now 1e-9, and a test with a small synthetic layer checks the result; energy numbers are unchanged.
 
-[23+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+In [PtyLab](https://github.com/PtyLab/PtyLab.py/pull/159), a Python package for conventional and Fourier ptychography, the object's total-variation step divided by `sqrt((gy + gx)**2)` instead of the gradient magnitude. For a complex object that made the step depend on the object's global phase, which is arbitrary in ptychography. It now uses `sqrt(|gy|**2 + |gx|**2)`, as PtyLab.m does; starting ePIE from the object times 1 or 1j now agrees to 3.3e-6 instead of 7.6e-3.
+
+In [M4](https://github.com/hannesill/m4/pull/71), which gives AI agents access to clinical databases such as MIMIC-IV and eICU, `m4 config claude` read and wrote the Claude Desktop config in the Windows default encoding, which could garble or drop other MCP servers' settings and report a failure after setup had worked. It now reads and writes the file as UTF-8.
+
+In [EvalScope](https://github.com/modelscope/evalscope/pull/2340), ModelScope's framework for evaluating LLMs, the ProcessBench prompt template was not a raw string, so Python turned the `\b` in `\boxed{}` into a backspace character and every prompt asked for the answer in `oxed{}`. The scorer only reads the index from `\boxed{...}`, so a model that gave the right index in another format got no credit. The backslash is now escaped, matching the official template.
+
+[20+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
