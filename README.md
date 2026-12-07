@@ -28,6 +28,8 @@
 
 Bay Area. Today I build machine learning systems, RAG knowledge bases and LLM agents, and evaluate them carefully enough to trust the numbers. My path runs from bio-sensing hardware and bioinformatics through applied ML in industry to LLM systems. <em>Having mental breakdowns from the breadth of interdisciplinary exposure is expected.</em>
 
+At Veru365 (fintech) I lead AI research and agent behavior: 25 merged pull requests into a LangGraph multi-agent financial advisor, covering routing state across turns, tool design, per-user LLM circuit breakers, a chat-topic side channel in encrypted traffic, red-teaming, and an LLM-as-judge pipeline with 97% accuracy at about 7x lower cost than a commercial tool.
+
 Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analytics (Georgia Tech).
 
 <!-- achievements:start (built by make_achievements.py; numbers computed from the contribution log) -->
@@ -45,7 +47,7 @@ Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analy
 
 ## Merged open-source fixes
 
-8 pull requests merged into 8 open-source projects, ranked by GitHub stars:
+11 pull requests merged into 10 open-source projects; the 8 projects with the most GitHub stars:
 
 <p>
 <a href="https://github.com/mims-harvard/ToolUniverse/pull/911"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-1-dark.svg"><img src="assets/oss-1-light.svg" width="100%" alt="mims-harvard/ToolUniverse: 1.8k stars, PR #911 merged. An agent tool returned 4 empty rows instead of 2,965 MedlinePlus genetics pages."></picture></a>
