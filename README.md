@@ -101,7 +101,7 @@ In ASU's [SimPhony](https://github.com/ScopeX-ASU/SimPhony/pull/4), a simulator 
 <!--END_SECTION:waka-->
 
 #### Certifications
-Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026) · Introduction to evals (Dec 2026) · Tool use with the Messages API (Dec 2026) · Introduction to Model Context Protocol (Dec 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
+Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026) · Introduction to evals (Dec 2026) · Tool use with the Messages API (Dec 2026) · Introduction to Model Context Protocol (Dec 2026) · Claude with Amazon Bedrock (Dec 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
 
 <h4 align="center">Languages &amp; tools</h4>
 
