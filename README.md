@@ -92,7 +92,9 @@ In [M4](https://github.com/hannesill/m4/pull/71), which gives AI agents access t
 
 In [EvalScope](https://github.com/modelscope/evalscope/pull/2340), ModelScope's framework for evaluating LLMs, the ProcessBench prompt template was not a raw string, so Python turned the `\b` in `\boxed{}` into a backspace character and every prompt asked for the answer in `oxed{}`. The scorer only reads the index from `\boxed{...}`, so a model that gave the right index in another format got no credit. The backslash is now escaped, matching the official template.
 
-[20+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+In Stanford HealthRex's [PhysicianBench](https://github.com/HealthRex/PhysicianBench/issues/7), a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in [58e5bd2](https://github.com/HealthRex/PhysicianBench/commit/58e5bd2).
+
+[23+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
