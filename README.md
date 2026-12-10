@@ -47,7 +47,7 @@ Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analy
 
 ## Merged open-source fixes
 
-11 pull requests merged into 10 open-source projects; the 8 projects with the most GitHub stars:
+15 pull requests merged into 14 open-source projects; the 8 projects with the most GitHub stars:
 
 <p>
 <a href="https://github.com/mims-harvard/ToolUniverse/pull/911"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-1-dark.svg"><img src="assets/oss-1-light.svg" width="100%" alt="mims-harvard/ToolUniverse: 1.8k stars, PR #911 merged. An agent tool returned 4 empty rows instead of 2,965 MedlinePlus genetics pages."></picture></a>
