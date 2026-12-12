@@ -94,9 +94,11 @@ In [EvalScope](https://github.com/modelscope/evalscope/pull/2340), ModelScope's 
 
 In [EvoScientist](https://github.com/EvoScientist/EvoScientist/pull/925), a framework of self-evolving AI-scientist agents, one half-typed server entry in `mcp.yaml` (an empty body or a key with no value) crashed the MCP loader, so the agents lost the tools of every configured server, not just the broken one. Bad entries are now skipped with a warning that names the server and the empty field, and the other servers still load.
 
+In insitro's [redun](https://github.com/insitro/redun/pull/139), a workflow engine for data and bioinformatics pipelines, a custom exception whose `__init__` takes several arguments could not be unpickled, so the redun console showed the failed task's error as "Unknown". When that happens the preview now rebuilds the exception without calling its constructor, so the real error type, message and attributes are shown.
+
 In Stanford HealthRex's [PhysicianBench](https://github.com/HealthRex/PhysicianBench/issues/7), a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in [58e5bd2](https://github.com/HealthRex/PhysicianBench/commit/58e5bd2).
 
-[28+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+[37+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
