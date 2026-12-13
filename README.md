@@ -98,7 +98,7 @@ In insitro's [redun](https://github.com/insitro/redun/pull/139), a workflow engi
 
 In Stanford HealthRex's [PhysicianBench](https://github.com/HealthRex/PhysicianBench/issues/7), a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in [58e5bd2](https://github.com/HealthRex/PhysicianBench/commit/58e5bd2).
 
-[37+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+[36+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
