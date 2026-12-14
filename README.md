@@ -113,7 +113,20 @@ In Stanford HealthRex's [PhysicianBench](https://github.com/HealthRex/PhysicianB
 <!--END_SECTION:waka-->
 
 #### Certifications
-Anthropic Academy — [Building with the Claude API](https://www.anthropic.com/learn) (Nov 2026) · Model Context Protocol: Advanced Topics (Nov 2026) · Claude Code in Action (Nov 2026) · Introduction to evals (Dec 2026) · Tool use with the Messages API (Dec 2026) · Introduction to Model Context Protocol (Dec 2026) · Claude with Amazon Bedrock (Dec 2026) · Claude on Google Cloud (Dec 2026) · Deploying Claude Enterprise with confidence (Dec 2026). CITI Program — Data or Specimens Only Research; Conflicts of Interest (2026).
+**Anthropic Academy** (9, newest first)
+- [Deploying Claude Enterprise with confidence](https://academy.claude.com/badges/64938836-cd34-4378-82d2-7156a1ccc5ff) · Dec 2026
+- [Claude on Google Cloud](https://academy.claude.com/verify/5f03dc3c08dacbaa8f86d804a7195776) · Dec 2026
+- [Claude with Amazon Bedrock](https://academy.claude.com/verify/d2cbb478af60f06b1d27db0bc2fa5fbe) · Dec 2026
+- [Introduction to Model Context Protocol](https://academy.claude.com/verify/028cdbf54e1d0ff82eff511d1f275f1c) · Dec 2026
+- [Tool use with the Messages API](https://academy.claude.com/verify/068e9ee96e591aa5a2513d34ec382fb7) · Dec 2026
+- [Introduction to evals](https://academy.claude.com/verify/65f75630daa1239ec75446aac4ee505d) · Dec 2026
+- [Claude Code in Action](https://academy.claude.com/verify/b8c463ff0f133daaf5602dbcfe1ee9b2) · Nov 2026
+- [Model Context Protocol: Advanced Topics](https://academy.claude.com/verify/5b444930ba91f759f1f265ce9c1aef3d) · Nov 2026
+- [Building with the Claude API](https://academy.claude.com/verify/130d89e2c167ebabdbd902574d4e00f6) · Nov 2026
+
+**CITI Program** · Data or Specimens Only Research; Conflicts of Interest (2026)
+
+All with credential IDs: [arashmparsa.github.io/certificates](https://arashmparsa.github.io/certificates.html)
 
 <h4 align="center">Languages &amp; tools</h4>
 
