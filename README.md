@@ -98,7 +98,15 @@ In insitro's [redun](https://github.com/insitro/redun/pull/139), a workflow engi
 
 In Stanford HealthRex's [PhysicianBench](https://github.com/HealthRex/PhysicianBench/issues/7), a benchmark that grades LLM agents on physician tasks in an EHR, the medication-frequency check matched patterns anywhere in the order text, so a checkpoint asking for a once-daily dose also accepted "twice daily" and "three times daily". I showed this with the real validator alongside another user's report of the opposite case, and the maintainers fixed both directions in [58e5bd2](https://github.com/HealthRex/PhysicianBench/commit/58e5bd2).
 
-[36+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+In [MCX](https://github.com/fangq/mcx/issues/285), Qianqian Fang's GPU Monte Carlo simulator of light transport in tissue, the Python diffusion-theory helpers shifted the source depth inside the caller's array, so integer positions such as `[0, 0, 0]` truncated it. `cwdiffusion` and `cwfluencediffusion` came out 32% low and `cwfluxdiffusion` 11% high, which also put the validation demo's diffusion curves up to 31% low. I reported it with a reproduction and a test, and the maintainer fixed all three in [47e2d67](https://github.com/fangq/mcx/commit/47e2d67).
+
+In AI2's [RewardBench](https://github.com/allenai/reward-bench/pull/303), a benchmark for the reward models used to train LLMs, a refactor changed the RewardBench 2 Ties score: prompts whose correct answers all got the same rating now divided by zero in the tie-break term instead of being skipped. With integer judge ratings that was 35 of 51 tied prompts for gpt-4.1, whose score moved from the published 0.854170 to 0.860947. Those prompts are skipped again, and the published number is reproduced.
+
+In Johns Hopkins' [R-Super](https://github.com/MrGiovanni/R-Super/pull/10), which turns radiology reports into per-voxel supervision for tumor segmentation (MICCAI 2025 best paper runner-up), the ball loss should fill its pseudo-mask with the N voxels given by the tumor volume in the report. An inverted check used the whole ball whenever the tumor was smaller than it, so an elongated 30 x 15 mm tumor got 15,514 voxels instead of 5,301. The report's volume is now used, and N is capped only when it exceeds the ball.
+
+In UMass's [Scalene](https://github.com/plasma-umass/scalene/pull/1165), a CPU, GPU and memory profiler for Python, the release workflow skipped Windows builds for Python 3.11, so PyPI had no wheel for it. pip then built from source, which needs MSVC and CMake for the memory-profiling library and otherwise installs without it, so memory profiling was silently missing. Windows wheels for Python 3.11 are now built.
+
+[37+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
