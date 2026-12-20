@@ -106,7 +106,11 @@ In Johns Hopkins' [R-Super](https://github.com/MrGiovanni/R-Super/pull/10), whic
 
 In UMass's [Scalene](https://github.com/plasma-umass/scalene/pull/1165), a CPU, GPU and memory profiler for Python, the release workflow skipped Windows builds for Python 3.11, so PyPI had no wheel for it. pip then built from source, which needs MSVC and CMake for the memory-profiling library and otherwise installs without it, so memory profiling was silently missing. Windows wheels for Python 3.11 are now built.
 
-[37+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+In scverse's [CellRank](https://github.com/scverse/cellrank/pull/1400), which estimates cell fates from single-cell data, the KL-divergence priming degree computed `0 * log2(0)` as NaN whenever a fate probability was exactly 0, and such a cell was given a divergence of 1 instead of its real value. Terminal cells always have probabilities of exactly 0 and 1, so all of them were affected, and the min-max scaling that follows shifted the other cells too. In a 600-cell simulation with three branches, every terminal cell scored 0.638; they now score 1.000, 0.699 and 0.511, matching SciPy.
+
+In [scikit-fingerprints](https://github.com/MLCIL/scikit-fingerprints/pull/717), a library of molecular fingerprints for chemoinformatics, the Hotelling T² check for whether a molecule is inside a model's applicability domain took its cutoff from the lower tail of the F distribution instead of the upper. At the default alpha of 0.1, only 9.7% of in-distribution samples counted as in domain, so filtering a screening library would discard most compounds the model handles well. With the upper quantile 89.1% do, and a new test checks that the rejection rate on same-distribution data stays close to alpha.
+
+[39+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
