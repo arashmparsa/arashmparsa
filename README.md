@@ -110,7 +110,9 @@ In scverse's [CellRank](https://github.com/scverse/cellrank/pull/1400), which es
 
 In [scikit-fingerprints](https://github.com/MLCIL/scikit-fingerprints/pull/717), a library of molecular fingerprints for chemoinformatics, the Hotelling T² check for whether a molecule is inside a model's applicability domain took its cutoff from the lower tail of the F distribution instead of the upper. At the default alpha of 0.1, only 9.7% of in-distribution samples counted as in domain, so filtering a screening library would discard most compounds the model handles well. With the upper quantile 89.1% do, and a new test checks that the rejection rate on same-distribution data stays close to alpha.
 
-[39+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+In Zhejiang University's [Easel](https://github.com/ZJU-REAL/Easel/pull/230), an open-source AI agent for creating and publishing social media content, the Windows installer built its environment with whatever Python was on PATH. On Python 3.15, which has no onnxruntime wheel, pip could not resolve the speech-recognition dependencies and setup failed. The installer now looks for Python 3.10 to 3.14, and otherwise says what to install.
+
+[38+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
