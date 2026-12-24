@@ -68,7 +68,7 @@ I fix bugs in the research code behind papers I read: the quiet kind, where a pi
 
 In Stanford MIMI's [Glyph](https://github.com/StanfordMIMI/Glyph/pull/2), which learns sparse concepts from foundation-model embeddings of clinical reports, labs and images, report files were decoded with the machine's locale. On Windows that turned UTF-8 symbols such as ×, ± and ≥ into garbage before tokenization, silently shifting the embeddings. Reports and lab JSON are now read as UTF-8.
 
-In Harvard's [ToolUniverse](https://github.com/mims-harvard/ToolUniverse/pull/911), a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A [second fix](https://github.com/mims-harvard/ToolUniverse/pull/934) made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53.
+In Harvard's [ToolUniverse](https://github.com/mims-harvard/ToolUniverse/pull/911), a library of biomedical tools that LLM agents call, the MedlinePlus genetics-index tool returned 4 rows with empty names (the section URLs) instead of the 2,965 pages in TopicIndex.xml. It now reads the pages one level down, so agents get every gene, condition, chromosome and handbook page. A [second fix](https://github.com/mims-harvard/ToolUniverse/pull/934) made the sequence tools ignore line breaks: FASTA pasted from Ensembl or NCBI is wrapped, and a wrapped 30-nt DNA sequence with 60% GC was reported as a 2,713 Da protein with 56.25% GC. The GC-content tool also rejects protein input now, instead of reporting 8.71% "GC" for TP53. A [third fix](https://github.com/mims-harvard/ToolUniverse/pull/1254) lets the adverse-event severity test read standard SDTM clinical-trial files, where severity is written MILD, MODERATE or SEVERE: the script tried to turn those words straight into integers and failed. It now grades them 1 to 3.
 
 In [PrismQuant](https://github.com/ForeverBlue816/PrismQuant/pull/6)'s GPTQ quantizer, `fasterquant` called `torch.cuda.synchronize()` unconditionally, so quantizing on a CPU-only machine crashed after the math had finished. It now synchronizes only when the weights are on a GPU.
 
@@ -112,7 +112,7 @@ In [scikit-fingerprints](https://github.com/MLCIL/scikit-fingerprints/pull/717),
 
 In Zhejiang University's [Easel](https://github.com/ZJU-REAL/Easel/pull/230), an open-source AI agent for creating and publishing social media content, the Windows installer built its environment with whatever Python was on PATH. On Python 3.15, which has no onnxruntime wheel, pip could not resolve the speech-recognition dependencies and setup failed. The installer now looks for Python 3.10 to 3.14, and otherwise says what to install.
 
-[38+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
+[36+ more fixes are under maintainer review; each is added here once merged.](https://arashmparsa.github.io/contributions.html)
 
 #### Selected projects
 | Project | What it shows |
