@@ -28,9 +28,7 @@ Run:  python build_assets.py   (needs Pillow for text measurement; Windows or ma
 Every visual is a static, self-hosted SVG, so nothing in this header depends on a
 third-party stats service. Edit the DATA sections and re-run to update.
 
-Star counts on the open-source rows are a snapshot (2026-12-02). Refresh with
-  gh api repos/OWNER/REPO --jq .stargazers_count
-Only MERGED pull requests belong in OSS_PRS (source: contributions.json, status "merged").
+The open-source cards and the merged count are drawn by build_contrib_list.py.
 """
 import base64
 import re
@@ -233,8 +231,8 @@ def banner(c, theme):
 # ---------------------------------------------------------------- highlights
 # DATA: public facts from the profile README only (no unpublished results, no collaborator names).
 HIGHLIGHTS = [
-    ("10", "blue", "merged open-source fixes",
-     "Silent bugs in the code behind papers, in projects from Stanford, Harvard and NTU labs."),
+    ("24", "blue", "merged open-source fixes",
+     "Silent bugs in the code behind papers, in projects from Stanford, Harvard, Johns Hopkins and AI2."),
     ("Veru365", "teal", "LLM agents and evals (fintech)",
      "LLM-as-judge pipelines, red-teaming production financial agents, adversarial eval sets, permission-aware retrieval."),
     ("UCSF", "coral", "clinical ML",
@@ -274,27 +272,8 @@ def highlights(c, theme):
         f"{n} {h}: {d}" for n, _, h, d in HIGHLIGHTS)))
 
 
-# ---------------------------------------------------------------- open-source rows
-# DATA: merged PRs only, from contributions.json (status "merged"); verified merged on GitHub 2026-12-02.
-# (owner, repo, PR number, stars snapshot, one-line fix in plain words)
-OSS_PRS = [
-    ("mims-harvard", "ToolUniverse", 911, 1814,
-     "An agent tool returned 4 empty rows instead of 2,965 MedlinePlus genetics pages."),
-    ("csinva", "imodels", 340, 1630,
-     "Importing imodels failed on fresh installs because of an undeclared dependency."),
-    ("MultiQC", "MultiQC", 3767, 1509,
-     "ngsderive v4 read-length support of 89.63% showed as 8963."),
-    ("ForeverBlue816", "PhysioWave", 4, 288,
-     "Installs on Python 3.9 failed with a misleading PyWavelets error."),
-    ("ForeverBlue816", "PrismQuant", 6, 158,
-     "GPTQ quantization crashed on CPU-only machines after the math had finished."),
-    ("HazyResearch", "intelligence-per-watt", 48, 122,
-     "The GPQA loader put the correct answer at option A on every question."),
-    ("chip-ai-agent", "PCBRouteAgent", 5, 87,
-     "Comments after values in the env file crashed the LLM provider."),
-    ("StanfordMIMI", "Glyph", 2, 39,
-     "Clinical reports were garbled before embedding on Windows."),
-]
+# ---------------------------------------------------------------- open-source cards
+# The featured pull requests and their text come from contributions.json; build_contrib_list.py draws the cards.
 
 ICON_STAR = ('<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 '
              '0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618'
@@ -327,27 +306,41 @@ def kstars(n):
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
-def oss_row(c, theme, i, owner, repo, num, stars, fix):
-    W, H = 880, 64
+def oss_card(c, theme, i, owner, repo, num, stars, who, what, fix, mono=None):
+    """One featured merged PR: project, what it is, what was fixed. mono = short text tile instead of an
+    avatar, for repos owned by a person (no personal photos)."""
+    W, H = 880, 94
     b = [f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="{RADIUS}" fill="{c["card"]}" stroke="{c["border"]}"/>',
-         f'<clipPath id="a"><rect x="16" y="14" width="36" height="36" rx="8"/></clipPath>',
-         f'<rect x="16" y="14" width="36" height="36" rx="8" fill="#ffffff" stroke="{c["border"]}"/>',  # transparent logos stay visible in dark mode
-         f'<image href="{avatar(owner)}" x="16" y="14" width="36" height="36" clip-path="url(#a)"/>']
-    sep = 610
-    assert 66 + tw(f"{owner}/{repo}", 14, True) < sep - 16, repo
-    assert 66 + tw(fix, 12) < sep - 16, fix
-    b.append(f'<text x="66" y="29" font-family="{SANS}" font-size="14" font-weight="400" fill="{c["muted"]}">'
-             f'{escape(owner)}/<tspan font-weight="700" fill="{c["text"]}">{escape(repo)}</tspan></text>')
-    b.append(t(66, 47, fix, 12, c["muted"]))
-    b.append(f'<line x1="{sep}" y1="16" x2="{sep}" y2="48" stroke="{c["border"]}"/>')
-    b.append(lucide(ICON_STAR, 632, 25, 14, c["muted"]))
-    b.append(t(652, 37, kstars(stars), 13, c["text"], 600))
-    b.append(lucide(ICON_MERGE, 714, 25, 14, c["green"]))
+         f'<clipPath id="a"><rect x="16" y="16" width="36" height="36" rx="8"/></clipPath>']
+    if mono:
+        b.append(f'<rect x="16" y="16" width="36" height="36" rx="8" fill="{c["chip"]}" stroke="{c["border"]}"/>')
+        b.append(t(34, 38.5, mono, 12, c["blue"], 700, anchor="middle"))
+    else:
+        b.append(f'<rect x="16" y="16" width="36" height="36" rx="8" fill="#ffffff" stroke="{c["border"]}"/>')
+        b.append(f'<image href="{avatar(owner)}" x="16" y="16" width="36" height="36" clip-path="url(#a)"/>')
+    sep = 636
+    head = f"{who} \u00b7 {repo}"
+    assert 66 + tw(head, 14, True) < sep - 16, head
+    assert 66 + tw(what, 12) < sep - 16, what
+    lines = wrap(fix, 12.5, sep - 16 - 66)
+    assert len(lines) <= 2, (repo, lines)
+    b.append(f'<text x="66" y="27" font-family="{SANS}" font-size="14" font-weight="400" fill="{c["muted"]}">'
+             f'{escape(who)} \u00b7 <tspan font-weight="700" fill="{c["text"]}">{escape(repo)}</tspan></text>')
+    b.append(t(66, 44, what, 12, c["muted"]))
+    for j, line in enumerate(lines):
+        b.append(t(66, 64 + j * 17, line, 12.5, c["text"]))
+    b.append(f'<line x1="{sep}" y1="18" x2="{sep}" y2="76" stroke="{c["border"]}"/>')
+    b.append(lucide(ICON_STAR, 654, 40, 14, c["muted"]))
+    b.append(t(674, 52, kstars(stars), 13, c["text"], 600))
+    b.append(lucide(ICON_MERGE, 724, 40, 14, c["green"]))
     label = f"PR #{num} merged"
-    assert 734 + tw(label, 13, True) < W - 12, label
-    b.append(t(734, 37, label, 13, c["text"], 600))
-    write(f"oss-{i}", theme, svg(W, H, "".join(b),
-                                f"{owner}/{repo}: {kstars(stars)} stars, PR #{num} merged. {fix}"))
+    assert 744 + tw(label, 13, True) < W - 8, label
+    b.append(t(744, 52, label, 13, c["text"], 600))
+    write(f"oss-{i}", theme, svg(W, H, "".join(b), oss_alt(owner, repo, num, stars, who, what, fix)))
+
+
+def oss_alt(owner, repo, num, stars, who, what, fix):
+    return f"{who}, {owner}/{repo}: {what}. {kstars(stars)} stars, PR #{num} merged. {fix}"
 
 
 # ---------------------------------------------------------------- link buttons
@@ -391,6 +384,4 @@ if __name__ == "__main__":
             link_button(c, theme, *l)
         banner(c, theme)
         highlights(c, theme)
-        for i, p in enumerate(OSS_PRS, 1):
-            oss_row(c, theme, i, *p)
     print("wrote", len(list(OUT.glob("*.svg"))), "svgs to", OUT)
