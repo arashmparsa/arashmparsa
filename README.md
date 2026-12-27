@@ -14,7 +14,7 @@
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg?v=990a8721"><img src="assets/highlights-light.svg?v=990a8721" width="100%" alt="Highlights. 24 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard, Johns Hopkins and AI2. Veru365 LLM agents and evals (fintech): LLM-as-judge pipelines, red-teaming production financial agents, adversarial eval sets, permission-aware retrieval. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model; eye-flow image analysis in Ophthalmology. 2015 bio-sensing hardware, UC Berkeley: Embedded firmware (C++, Teensy/Arduino), four-layer PCBs, sensor signal processing, computer vision for sensing. 2022 applied ML at Optelligence: Regression and classification models, CNNs and graph neural networks on experimental data, A/B testing. NCU biomedical data, Taiwan: Blood Raman spectroscopy for cancer detection; bulk and spatial transcriptomics, RNA-seq, single-cell."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg?v=6e8a30c1"><img src="assets/highlights-light.svg?v=6e8a30c1" width="100%" alt="Highlights. 25 merged open-source fixes: Silent bugs in the code behind papers, in projects from Stanford, Harvard, Johns Hopkins and AI2. Veru365 LLM agents and evals (fintech): LLM-as-judge pipelines, red-teaming production financial agents, adversarial eval sets, permission-aware retrieval. UCSF clinical ML: Point-in-time clinical trial matching from timestamped notes with a small CPU-trained model; eye-flow image analysis in Ophthalmology. 2015 bio-sensing hardware, UC Berkeley: Embedded firmware (C++, Teensy/Arduino), four-layer PCBs, sensor signal processing, computer vision for sensing. 2022 applied ML at Optelligence: Regression and classification models, CNNs and graph neural networks on experimental data, A/B testing. NCU biomedical data, Taiwan: Blood Raman spectroscopy for cancer detection; bulk and spatial transcriptomics, RNA-seq, single-cell."></picture>
 </p>
 
 <!-- metrics:start (lowlighter/metrics, MIT; updated daily by .github/workflows/metrics.yml) -->
@@ -48,7 +48,7 @@ Background: BS Bioengineering/Bioinformatics (UC Santa Cruz); Data Science/Analy
 <!-- oss:start (built by build_contrib_list.py) -->
 ## Open-source fixes
 
-I look for bugs in research code that runs but gives wrong results. 24 pull requests merged into 22 open-source projects; 6 of the most significant:
+I look for bugs in research code that runs but gives wrong results. 25 pull requests merged into 23 open-source projects; 6 of the most significant:
 
 <p>
 <a href="https://github.com/allenai/reward-bench/pull/303"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-1-dark.svg?v=0d4a8ea8"><img src="assets/oss-1-light.svg?v=0d4a8ea8" width="100%" alt="Allen Institute for AI, allenai/reward-bench: Benchmark for the reward models used to train LLMs. 752 stars, PR #303 merged. The Ties score divided by zero on 35 of 51 tied gpt-4.1 prompts, moving it off the published value. It matches again."></picture></a>
@@ -59,7 +59,7 @@ I look for bugs in research code that runs but gives wrong results. 24 pull requ
 <a href="https://github.com/MLCIL/scikit-fingerprints/pull/717"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-6-dark.svg?v=37a4be53"><img src="assets/oss-6-light.svg?v=37a4be53" width="100%" alt="Python library, MLCIL/scikit-fingerprints: Molecular fingerprints for chemoinformatics. 407 stars, PR #717 merged. The applicability-domain check used the wrong tail of the F distribution and kept 9.7% of in-distribution samples, now 89.1%."></picture></a>
 </p>
 
-<b><a href="https://arashmparsa.github.io/contributions.html">All 24 merged fixes, and 36 under review</a></b>
+<b><a href="https://arashmparsa.github.io/contributions.html">All 25 merged fixes, and 36 under review</a></b>
 <!-- oss:end -->
 <!-- header:end -->
 
